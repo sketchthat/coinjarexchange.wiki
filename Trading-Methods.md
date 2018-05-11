@@ -1,0 +1,1 @@
+**[Offical Documentation](https://docs.exchange.coinjar.com/trading-api/)**
