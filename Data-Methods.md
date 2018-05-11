@@ -1,6 +1,4 @@
-# Data Methods
-
-### [Offical Documentation](https://docs.exchange.coinjar.com/data-api/)
+**[Offical Documentation](https://docs.exchange.coinjar.com/data-api/)**
 
 - [getProductTicker(id: string): Promise<Product>](https://docs.exchange.coinjar.com/data-api/#/reference/products/product/ticker)
 - [getTrades(id: string, qs?: TradeQueryString): Promise<Trade[]>](https://docs.exchange.coinjar.com/data-api/#/reference/products/product/trades)
