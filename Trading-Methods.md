@@ -13,19 +13,19 @@
 - [`getAccountLines(accountNumber: string, qs?: AccountLineQueryString): Promise<AccountLine[]>`](https://docs.exchange.coinjar.com/trading-api/#/reference/accounts/account/get-account-lines)
 
 ### Fees
-- [`getFees(qs?: FeeQueryString): Promise<Fee[]>`](https://docs.exchange.coinjar.com/trading-api/#/reference/fee-charges/fee-charge-collection/list-fee-charges)
+- [`getFees(qs?: FeeQueryString): Promise<FeeResponse>`](https://docs.exchange.coinjar.com/trading-api/#/reference/fee-charges/fee-charge-collection/list-fee-charges)
 
 ### List of Fills
-- [`getFills(qs?: FillQueryString): Promise<Fill[]>`](https://docs.exchange.coinjar.com/trading-api/#/reference/fills/fill-collection/list-fills)
+- [`getFills(qs?: FillQueryString): Promise<FillResponse>`](https://docs.exchange.coinjar.com/trading-api/#/reference/fills/fill-collection/list-fills)
 
 ### Single Fill
 - [`getFill(tid: string): Promise<Fill>`](https://docs.exchange.coinjar.com/trading-api/#/reference/fills/fill/fetch-fill)
 
 ### Open Orders
-- [`getOrders(qs?: OrderQueryString): Promise<Order[]>`](https://docs.exchange.coinjar.com/trading-api/#/reference/orders/order-collection/list-orders)
+- [`getOrders(qs?: OrderQueryString): Promise<OrderResponse>`](https://docs.exchange.coinjar.com/trading-api/#/reference/orders/order-collection/list-orders)
 
 ### All Orders
-- [`getOrdersAll(qs?: OrderQueryString): Promise<Order[]>`](https://docs.exchange.coinjar.com/trading-api/#/reference/orders/order-collection/list-all-orders)
+- [`getOrdersAll(qs?: OrderQueryString): Promise<OrderResponse>`](https://docs.exchange.coinjar.com/trading-api/#/reference/orders/order-collection/list-all-orders)
 
 ### Create Order
 - [`postOrderCreate(data: OrderCreate): Promise<Order>`](https://docs.exchange.coinjar.com/trading-api/#/reference/orders/order-collection/create-an-order)
@@ -52,7 +52,7 @@
 - [`deleteTokenRevoke(id: string): Promise<Token>`](https://docs.exchange.coinjar.com/trading-api/#/reference/tokens/token/revoke-an-api-token)
 
 ### Get Transfers
-- [`getTransfers(qs?: TransferQueryString): Promise<Transfer[]>`](https://docs.exchange.coinjar.com/trading-api/#/reference/transfers/transfer-collection/list-all-transfers)
+- [`getTransfers(qs?: TransferQueryString): Promise<TransferResponse>`](https://docs.exchange.coinjar.com/trading-api/#/reference/transfers/transfer-collection/list-all-transfers)
 
 ### Create Transfer
 - [`postTransfersCreate(data: TransferCreate): Promise<Transfer>`](https://docs.exchange.coinjar.com/trading-api/#/reference/transfers/transfer-collection/create-a-deposit-transfer)
